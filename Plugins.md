@@ -60,6 +60,16 @@ To install a plugin, simply copy its files into Synapse's plugin directory. Note
 
 Attention, though they can be loaded and unloaded at runtime, qualified plugins, such as IRepositoryPlugins, must be loaded at startup time to work properly.
 
+## Docker
+
+If you run `Synapse` on `Docker`, we strongly recommend you mount a host plugins directory into the `Synapse` repository, so that you can manage your plugins with some degree of persistence.
+
+On Docker, you can achieve that by addind the '-v' flag when running the server:
+
+```
+docker run **-v /MyHostPluginDirectory:/app/plugins**
+```
+
 # Qualified plugins
 
 Synapse defines qualified plugin interfaces, used to perform and extend specific type of work.
