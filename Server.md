@@ -8,6 +8,14 @@ Its key features are:
 - Instanciates, drives and manages workflow instances
 - Performs complex event correlations
 
+## Installing
+
+The server can be installed in many different way, but the easier is doubtlessly to use `synctl`:
+
+```
+synctl system install --help
+```
+
 ## Configuration
 
 ### appsettings file
