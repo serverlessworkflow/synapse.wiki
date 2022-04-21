@@ -97,7 +97,7 @@ The official repository plugin for [EventStore](https://eventstore.com)
 
 ##### Installing
 
-Download the latest release of the `EventStore` repository plugin into the server's plugin directory
+Donwload the [latest release of the `EventStore` repository plugin](https://github.com/serverlessworkflow/synapse/releases/EventStoreRepositoryPlugin.tar.gz)
 
 ***Attention**: Requires the server to restart to work as expected*
 
@@ -125,11 +125,11 @@ Pass the `SYNAPSE_PERSISTENCE_READMODEL_DEFAULT_REPOSITORY=EventStore` environme
 
 #### MongoDB
 
-The official repository plugin for [https://www.mongodb.com/)
+The official repository plugin for [MongoDB](https://www.mongodb.com/)
 
 ##### Installing
 
-Download the latest release of the `MongoDB` repository plugin into the server's plugin directory
+Download the [latest release of the `MongoDB` repository plugin](https://github.com/serverlessworkflow/synapse/releases/MongoDbRepositoryPlugin.tar.gz) into the server's plugin directory
 
 ***Attention**: Requires the server to restart to work as expected*
 
