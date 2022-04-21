@@ -64,9 +64,9 @@ Attention, though they can be loaded and unloaded at runtime, qualified plugins,
 
 Synapse defines qualified plugin interfaces, used to perform and extend specific type of work.
 
-### IRepositoryPlugin
+### Repository plugin
 
-IRepositoryPlugin implementations are used by the Synapse server to create the repositories used to abstract the data-layer, technology-specific work to perform to persist the data used by the application.
+[Repository plugin](https://github.com/serverlessworkflow/synapse/tree/main/src/core/Synapse.Infrastructure/Plugins/IRepositoryPlugin.cs) implementations are used by the Synapse server to create the repositories used to abstract the data-layer, technology-specific work to perform to persist the data used by the application.
 
 It requires the implementation of an additional `CreateRepository` method, which is used to create said repositories.
 
@@ -90,3 +90,67 @@ public class MyRepositoryPlugin
 
 }
 ```
+
+#### EventStore
+
+The official repository plugin for [EventStore](https://eventstore.com)
+
+##### Installing
+
+Download the latest release of the `EventStore` repository plugin into the server's plugin directory
+
+***Attention**: Requires the server to restart to work as expected*
+
+##### Configuring
+
+Edit the `EventStore` connection string in the plugin's `settings.plugin.json` file.
+
+```json
+{
+  "ConnectionStrings": {
+    "EventStore": "esdb://localhost:2113?tls=false"
+  }
+}
+```
+
+##### Usage
+
+**Default Write Model Repository:**
+
+Pass the `SYNAPSE_PERSISTENCE_WRITEMODEL_DEFAULT_REPOSITORY=EventStore` environment variable to the `server`
+
+**Default Read Model Repository:**
+
+Pass the `SYNAPSE_PERSISTENCE_READMODEL_DEFAULT_REPOSITORY=EventStore` environment variable to the `server`
+
+#### MongoDB
+
+The official repository plugin for [https://www.mongodb.com/)
+
+##### Installing
+
+Download the latest release of the `MongoDB` repository plugin into the server's plugin directory
+
+***Attention**: Requires the server to restart to work as expected*
+
+##### Configuring
+
+Edit the `MongoDB` connection string in the plugin's `settings.plugin.json` file.
+
+```json
+{
+  "ConnectionStrings": {
+    "MongoDB": "mongodb://localhost:27017"
+  }
+}
+```
+
+##### Usage
+
+**Default Write Model Repository:**
+
+Pass the `SYNAPSE_PERSISTENCE_WRITEMODEL_DEFAULT_REPOSITORY=MongoDB` environment variable to the `server`
+
+**Default Read Model Repository:**
+
+Pass the `SYNAPSE_PERSISTENCE_READMODEL_DEFAULT_REPOSITORY=MongoDB` environment variable to the `server`
