@@ -67,7 +67,7 @@ If you run `Synapse` on `Docker`, we strongly recommend you mount a host plugins
 On Docker, you can achieve that by addind the '-v' flag when running the server:
 
 ```
-docker run **-v /MyHostPluginDirectory:/app/plugins**
+docker run -v /MyHostPluginDirectory:/app/plugins ghcr.io/serverlessworkflow/synapse:latest 
 ```
 
 # Qualified plugins
