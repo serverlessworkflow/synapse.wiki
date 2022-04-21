@@ -64,7 +64,7 @@ Attention, though they can be loaded and unloaded at runtime, qualified plugins,
 
 Synapse defines qualified plugin interfaces, used to perform and extend specific type of work.
 
-### Repository plugin
+### Repository plugins
 
 [Repository plugin](https://github.com/serverlessworkflow/synapse/tree/main/src/core/Synapse.Infrastructure/Plugins/IRepositoryPlugin.cs) implementations are used by the Synapse server to create the repositories used to abstract the data-layer, technology-specific work to perform to persist the data used by the application.
 
