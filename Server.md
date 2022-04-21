@@ -1,5 +1,3 @@
-# Server
-
 The server is the core component of the Synapse solution.
 
 It hosts the Management, Runtime and Monitoring APIs, as well as the Dashboard.
