@@ -2,7 +2,7 @@ Starting from [0.1.2](https://github.com/serverlessworkflow/synapse/releases/0.1
 
 # Overview
 
-## Metadata:
+## Metadata
 
 A plugin must define exactly one `plugin.json` file[1], which contains the metadata used to describe it.
 
