@@ -1,6 +1,6 @@
 `synctl` is Synapse's Command Line Interface (CLI). It has access to Synapse's Management and Monitoring APIs and is intended as an alternative to, say, using Postman against Synapse's Open API documentation.
 
-# Install
+# Installing
 
 Simply download and extract `synctl` binaries. 
 
