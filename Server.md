@@ -10,6 +10,10 @@ Its key features are:
 
 ## Configuration
 
+### appsettings file
+
+The server can be fully configured using the appsettings.json file. Check its root model [application options](https://github.com/serverlessworkflow/synapse/blob/main/src/core/Synapse.Application/Configuration/SynapseApplicationOptions.cs) for more info.
+
 ### Environment Variables
 
 The server can be fully configured using the following environment variables:
