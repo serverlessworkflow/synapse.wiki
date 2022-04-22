@@ -129,10 +129,6 @@ Edit the `EventStore` connection string in the plugin's `settings.plugin.json` f
 
 Pass the `SYNAPSE_PERSISTENCE_WRITEMODEL_DEFAULT_REPOSITORY=EventStore` environment variable to the `server`
 
-**Default Read Model Repository:**
-
-Pass the `SYNAPSE_PERSISTENCE_READMODEL_DEFAULT_REPOSITORY=EventStore` environment variable to the `server`
-
 #### MongoDB
 
 The official repository plugin for [MongoDB](https://www.mongodb.com/)
@@ -156,10 +152,6 @@ Edit the `MongoDB` connection string in the plugin's `settings.plugin.json` file
 ```
 
 ##### Usage
-
-**Default Write Model Repository:**
-
-Pass the `SYNAPSE_PERSISTENCE_WRITEMODEL_DEFAULT_REPOSITORY=MongoDB` environment variable to the `server`
 
 **Default Read Model Repository:**
 
