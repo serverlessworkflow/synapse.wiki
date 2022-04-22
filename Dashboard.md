@@ -8,7 +8,7 @@ As a Progressive Web App (PWA), it can be installed on most systems by modern we
 
 The Dashboard is shipped with the Synapse server application.
 
-Please read the [documentation]() to learn how to install a Synapse server.
+Please read the [documentation](https://github.com/serverlessworkflow/synapse/wiki/Server#installing) to learn how to install a Synapse server.
 
 # Getting started
 
