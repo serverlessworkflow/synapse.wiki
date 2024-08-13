@@ -1,5 +1,3 @@
-# API Documentation
-
 This document provides an overview of the API endpoints available for managing resources using Synapse. The API is designed to interact with resources such as correlations, using standard HTTP methods.
 
 ## Table of Contents
