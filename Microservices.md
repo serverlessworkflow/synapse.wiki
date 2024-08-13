@@ -1,5 +1,3 @@
-# Synapse Microservices
-
 Synapse is built upon a microservice-oriented architecture designed to enhance scalability, resilience, and maintainability. Each microservice is specialized to handle specific aspects of the system, allowing for effective management and optimization. This document provides an in-depth look at each of the core components that make up Synapse and offers best practices for their usage.
 
 ## API Server
