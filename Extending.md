@@ -1,5 +1,3 @@
-# Extending Synapse
-
 Extend Synapse functionality using **Workflow Extensions**, **Custom Functions**, and **Plugins**. These mechanisms enable you to integrate with additional services and extend capabilities beyond the default implementations.
 
 ## Workflow Extensions
