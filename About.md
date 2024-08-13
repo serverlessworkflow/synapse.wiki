@@ -1,5 +1,3 @@
-# About Synapse
-
 **Synapse** is a sophisticated, open-source Workflow Management System (WFMS) designed to be cloud vendor-agnostic and highly extensible. It follows the [Serverless Workflow specification](https://github.com/serverlessworkflow/specification) and provides a platform for orchestrating complex workflows in a serverless environment.
 
 ## What is Serverless Workflow?
