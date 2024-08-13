@@ -1,40 +1,35 @@
-<p align="center">
-  <img src="https://github.com/serverlessworkflow/synapse/blob/main/assets/images/synapse-color.png" height="350px" alt="Synapse Logo"/>
-</p>
+# Welcome to the Synapse Wiki
 
-1. [What is Synapse?](#what-is-synapse)
-1. [Why Synapse?](#why-synapse)
-1. [How does Synapse work?](#how-does-synapse-work)
+**Synapse** is a powerful, vendor-neutral, open-source Workflow Management System (WFMS) that adheres to the [Serverless Workflow specification](https://github.com/serverlessworkflow/specification). This Wiki serves as a comprehensive resource for getting started, exploring advanced features, and contributing to the project.
 
-# What is Synapse?
+## Getting Started
 
-Synapse is a vendor-neutral, free, open-source, and community-driven Workflow Management System (WFMS) implementing the [Serverless Workflow specification](https://github.com/serverlessworkflow/specification).
+- **[About Synapse](About):** A brief overview of what Synapse is and what it offers.
+- **[Installation Guide](Installation):** Step-by-step instructions to set up Synapse on your local machine or in the cloud.
+- **[Quick Start](Quick-Start):** A hands-on tutorial to help you create and run your first workflow.
 
-## Serverless Workflow
+## Documentation
 
-CNCF Serverless Workflow defines a vendor-neutral, open-source, and fully community-driven ecosystem for defining and running DSL-based workflows that target the Serverless technology domain. 
+- **[Workflow Concepts](https://github.com/serverlessworkflow/specification/blob/main/dsl-reference.md):** Learn about the core concepts behind workflows in Synapse, including tasks, transitions, and event handling.
+- **[API Documentation](API-Documentation):** Detailed documentation of the Synapse API, including endpoints, request/response formats, and usage examples.
+- **[CLI Usage](CLI-Usage):** Guide on how to interact with Synapse using the command-line interface (`synctl`).
 
-As a technology agnostic DSL, it allows to describe complex workflows that can be carried accross platforms seeminglessly.
+## Advanced Topics
 
-# Why Synapse?
+- **[Microservices](Microservices):** Explore the different components that make up Synapse and how they interact.
+- **[Extending](Extending):** Discover how to enhance Synapse by integrating custom services and defining custom logic through extensions, custom functions, and plugins.
+- **[Scaling and Performance](Scaling):** Tips and best practices for scaling Synapse in production environments.
 
-- <u>Vendor-agnostic:</u> though initially created by [Neuroglia SRL](https://neuroglia.io), the project has been given to the [CNCF](https://www.cncf.io/) at its earliest stage
-- <u>Cross-platform:</u> runs natively on `Windows`, `Linux`, `Mac OSX`, `Docker` and `Kubernetes`
-- <u>No dependencies:</u> Synapse has NO dependency, aside from the database(s) you choose to use 
-- <u>Design Patterns:</u> Synapse has been developped using modern design patterns such as [Domain Driven Design (DDD)](https://martinfowler.com/bliki/DomainDrivenDesign.html), [Command and Query Responsibility Seggregation (CQRS)](https://martinfowler.com/bliki/CQRS.html), [Repository Pattern](https://martinfowler.com/eaaCatalog/repository.html), [Flux/Redux](https://facebook.github.io/flux/docs/in-depth-overview/#:~:text=Flux%20is%20the%20application%20architecture,a%20lot%20of%20new%20code.), etc., which drastically improves both maintainability and performances, and which considerably reduces implementation efforts
-- <u>Very fast:</u> unlike most if not all other runtimes, Synapse isolates a whole instance into a single process, instead of isolating all the activities the workflow is made out of, resulting in considerably faster execution time
-- <u>Application Programing Interfaces (APIs):</u> Synapse exposes both `HTTP REST`, `GRPC` and `WebSocket` (SignalR) APIs to ensure fast, reliable and standardized communications
-- <u>User Interfaces (UIs):</u> Synapse offers both a Dashboard Web Assembly (WASM) Single Page Application (SPA) and a Command Line Interface (CLI) to manage and monitor workflows
-- <u>DSL driven:</u> last but not least, Synapse relies on the awesome and amazingly portable [Serverless Workflow DSL](https://github.com/serverlessworkflow/specification), ensuring cross-compatibility with any and all implementations of the specification
+## Contributing
 
-# How does Synapse work?
+- **[Contribution Guidelines](https://github.com/serverlessworkflow/synapse/CONTRIBUTING.md):** How to get involved with the Synapse project, including submitting issues, contributing code, and improving documentation.
+- **[Community](https://github.com/serverlessworkflow/synapse/community):** Join discussions, find help, and connect with other contributors.
 
-<p align="center">
-  <img src="https://github.com/serverlessworkflow/synapse/blob/main/assets/images/app.diagram.png" alt="How does Synapse work?"/>
-</p>
+## Community & Support
 
-- Users or third party applications interact with Synapse using one of the Management APIs, should it be `HTTP REST`, `GRPC` or `Websocket`. Alternatively, they can delegate the API calls to the `CLI` or to the `Dashboard`
-- Commands and queries are handled by the application. When a new workflow instance has been started, the application uses the configured Runtime Host to create an isolated computing unit - known as the worker - for its processing, should it be a process (when running natively), a container (when running on Docker) or a pod (when running on Kubernetes)
-- The worker and the server communicate with each other in real time using the configured Runtime API, should it be `GRPC` or `Websocket`.
-- When the workflow instance has been executed, its hosting computing unit is disposed of after collecting all relevent artifacts from it (logs, metrics, ...)
-- Users or third party applications can monitor progress and changes via the Monitoring APIs, or by configuring a sink to which the application will publish [Cloud Events]()
+- **[Discussions](https://github.com/serverlessworkflow/synapse/discussions):** Engage with other users and developers, ask questions, and share your experiences.
+- **[Code of Conduct](https://github.com/serverlessworkflow/synapse/CODE_OF_CONDUCT.md):** Understand the standards we uphold in our community interactions.
+
+## License
+
+Synapse is licensed under the [Apache 2.0 License](https://github.com/serverlessworkflow/synapse/blob/main/LICENSE).
