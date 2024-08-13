@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 Welcome to Synapse! This guide will walk you through the steps to create and run your first workflow using Synapse. By following these steps, you'll get a basic workflow up and running in no time.
 
 ## Prerequisites
