@@ -1,5 +1,3 @@
-# Scaling and Performance
-
 Optimizing scaling and performance is crucial for ensuring that Synapse handles high loads effectively and efficiently. As a microservice-oriented architecture, Synapse provides built-in mechanisms to help you manage scaling and performance. This document offers guidance on how to leverage these features to optimize your Synapse deployment.
 
 ## Horizontal Scaling
