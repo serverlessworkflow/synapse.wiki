@@ -1,5 +1,3 @@
-# CLI Usage
-
 This document provides an overview of how to use the Synapse Command Line Interface (CLI) to interact with various resources such as workflows, correlators, and namespaces.
 
 ## Table of Contents
