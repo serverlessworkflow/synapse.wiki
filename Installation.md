@@ -52,13 +52,13 @@ For development purposes, if you wish to build the Docker images yourself, follo
 3. **Build the Docker images:**
 
     ```bash
-    docker-compose build
+    docker-compose -f docker-compose.build.yml build
     ```
 
 4. **Start the Synapse services:**
 
     ```bash
-    docker-compose up
+    docker-compose -f docker-compose.build.yml up
     ```
 
 ### Kubernetes
