@@ -1,5 +1,3 @@
-# Synapse Installation Guide
-
 This guide provides step-by-step instructions for setting up Synapse on your local machine or in a cloud environment. Synapse can be deployed using Docker, Kubernetes, or directly on your system using the provided .NET binaries.
 
 ## Installation Methods
