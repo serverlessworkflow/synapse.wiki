@@ -16,7 +16,7 @@
 
 ## Advanced Topics
 
-- **[Microservices](Microservices):** Explore the different components that make up Synapse and how they interact.
+- **[Architecture](Architecture):** Explore the different components that make up Synapse and how they interact.
 - **[Extending](Extending):** Discover how to enhance Synapse by integrating custom services and defining custom logic through extensions, custom functions, and plugins.
 - **[Scaling and Performance](Scaling):** Tips and best practices for scaling Synapse in production environments.
 
