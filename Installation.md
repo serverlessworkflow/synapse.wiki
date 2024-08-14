@@ -122,7 +122,7 @@ Running Synapse directly with .NET binaries allows you to run the services witho
 
 #### Prerequisites:
 
-- **.NET 8.0 SDK**: Ensure the .NET 8.0 SDK is installed on your system. You can download it from [Microsoft's official website](https://dotnet.microsoft.com/download/dotnet/8.0).
+- **.NET 8.0 Runtime**: Ensure the .NET 8.0 Runtime is installed on your system. You can download it from [Microsoft's official website](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 #### Steps:
 
