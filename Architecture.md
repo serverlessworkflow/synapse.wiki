@@ -1,4 +1,4 @@
-Synapse is built upon a microservice-oriented architecture designed to enhance scalability, resilience, and maintainability. Each microservice is specialized to handle specific aspects of the system, allowing for effective management and optimization. This document provides an in-depth look at each of the core components that make up Synapse and offers best practices for their usage.
+Synapse is built on a resource-oriented architecture, inspired by Kubernetes, to optimize scalability, resilience, and maintainability. Each component is specialized to manage distinct system resources, ensuring efficient operation and seamless integration. This document provides an in-depth overview of Synapse's core components and offers best practices for their effective usage.
 
 ## API Server
 
