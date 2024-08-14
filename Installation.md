@@ -1,22 +1,43 @@
+# Synapse Installation Guide
+
 This guide provides step-by-step instructions for setting up Synapse on your local machine or in a cloud environment. Synapse can be deployed using Docker, Kubernetes, or directly on your system using the provided .NET binaries.
-
-## Prerequisites
-
-Before you begin, ensure you have the following software installed:
-
-- **Docker** (for containerized deployment)
-- **Kubernetes** (optional, for deploying in a Kubernetes cluster)
-- **Git** (to clone the repository)
-- **.NET 8.0 SDK** (for running the Synapse services directly)
-- **`synctl` CLI** (for managing workflows from the command line)
 
 ## Installation Methods
 
-### 1. Docker Compose
+### Docker Compose
 
-The easiest way to get started with Synapse is by using Docker Compose. This method allows you to run all Synapse components as Docker containers.
+The Docker Compose method allows you to run all Synapse components as Docker containers.
+
+#### Prerequisites:
+
+- **Docker**: Ensure that Docker is installed on your system. You can download it from [Docker's official website](https://www.docker.com/get-started).
 
 #### Steps:
+
+1. **Download the Docker Compose file:**
+
+    ```bash
+    wget https://raw.githubusercontent.com/serverlessworkflow/synapse/main/deployments/docker-compose/docker-compose.yml
+    ```
+
+2. **Start the Synapse services:**
+
+    ```bash
+    docker-compose up
+    ```
+
+This will start the Synapse services as defined in the `docker-compose.yml` file. The API server and other components will be accessible according to the configuration in this file.
+
+#### Development Installation with Docker Compose
+
+For development purposes, if you wish to build the Docker images yourself, follow these steps:
+
+##### Prerequisites:
+
+- **Docker**: Ensure that Docker is installed on your system.
+- **Git**: You need Git to clone the repository.
+
+##### Steps:
 
 1. **Clone the Synapse Repository:**
 
@@ -42,33 +63,34 @@ The easiest way to get started with Synapse is by using Docker Compose. This met
     docker-compose up
     ```
 
-This will start the Synapse services as defined in the `docker-compose.yml` file. The API server and other components will be accessible according to the configuration in this file.
+### Kubernetes
 
-### 2. Kubernetes
+Deploying Synapse in a Kubernetes cluster provides a robust solution for production environments.
 
-For deploying Synapse in a Kubernetes cluster, you can use the provided Helm chart or YAML configurations.
+#### Prerequisites:
 
-#### Steps:
-
-1. **Install Helm** (if not already installed):
+- **Kubernetes**: Ensure you have access to a Kubernetes cluster.
+- **Helm**: Helm must be installed to manage Kubernetes applications. You can install Helm using the following command:
 
     ```bash
     curl https://raw.githubusercontent.com/helm/helm/main/scripts/get-helm-3 | bash
     ```
 
-2. **Add the Synapse Helm repository:**
+#### Steps:
+
+1. **Add the Synapse Helm repository:**
 
     ```bash
     helm repo add synapse https://serverlessworkflow.github.io/synapse/charts
     ```
 
-3. **Install Synapse using Helm:**
+2. **Install Synapse using Helm:**
 
     ```bash
     helm install synapse synapse/synapse
     ```
 
-4. **Verify the installation:**
+3. **Verify the installation:**
 
     ```bash
     kubectl get pods -n synapse
@@ -76,9 +98,13 @@ For deploying Synapse in a Kubernetes cluster, you can use the provided Helm cha
 
 This will deploy Synapse components within your Kubernetes cluster. You can customize the installation using Helm values.
 
-### 3. Running with .NET Binaries
+### Running with .NET Binaries
 
-You can also run Synapse directly using the provided .NET binaries. This method requires the .NET 8.0 runtime environment.
+Running Synapse directly with .NET binaries allows you to run the services without Docker or Kubernetes.
+
+#### Prerequisites:
+
+- **.NET 8.0 SDK**: Ensure the .NET 8.0 SDK is installed on your system. You can download it from [Microsoft's official website](https://dotnet.microsoft.com/download/dotnet/8.0).
 
 #### Steps:
 
@@ -107,23 +133,23 @@ You can also run Synapse directly using the provided .NET binaries. This method 
     dotnet Synapse.Operator.dll
     ```
 
-### 4. Using the `synctl` CLI
+### Using the `synctl` CLI
 
-The `synctl` CLI allows you to interact with the Synapse API from the command line. Here's how to set it up:
+The `synctl` CLI allows you to interact with the Synapse API from the command line.
+
+#### Prerequisites:
+
+- **`synctl` CLI**: Download the `synctl` binary from the [Synapse releases page](https://github.com/serverlessworkflow/synapse/releases).
 
 #### Steps:
 
-1. **Download `synctl`:**
-
-    Download the `synctl` binary from the [Synapse releases page](https://github.com/serverlessworkflow/synapse/releases).
-
-2. **Make the binary executable:**
+1. **Make the binary executable:**
 
     ```bash
     chmod +x synctl
     ```
 
-3. **Set up the Synapse API server:**
+2. **Set up the Synapse API server:**
 
     ```bash
     synctl config set-api default -server=http://localhost:8080
@@ -135,7 +161,6 @@ You can now use `synctl` to create, manage, and run workflows.
 
 - **[Quick Start Guide](Quick-Start):** Learn how to create and run your first workflow.
 - **[API Documentation](API-Documentation):** Explore the API endpoints and how to use them.
-- **[Advanced Configuration](Advanced-Configuration):** Customize your Synapse installation.
 
 ## Troubleshooting
 
