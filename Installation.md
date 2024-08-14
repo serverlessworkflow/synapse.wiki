@@ -61,6 +61,8 @@ For development purposes, if you wish to build the Docker images yourself, follo
     docker-compose -f docker-compose.build.yml up
     ```
 
+---
+
 ### Kubernetes
 
 Deploying Synapse in a Kubernetes cluster provides a robust solution for production environments.
@@ -76,25 +78,43 @@ Deploying Synapse in a Kubernetes cluster provides a robust solution for product
 
 #### Steps:
 
-1. **Add the Synapse Helm repository:**
+1. **Download the Synapse Helm charts:**
 
-    ```bash
-    helm repo add synapse https://serverlessworkflow.github.io/synapse/charts
+   If you're not using a Helm repository hosted via GitHub Pages, you can manually download the Helm charts from the Synapse repository.
+
+   ```bash
+   wget https://github.com/serverlessworkflow/synapse/releases/download/<version>/helm-charts-<version>.tgz
     ```
 
-2. **Install Synapse using Helm:**
+2. **Install the Helm charts:**
 
-    ```bash
-    helm install synapse synapse/synapse
-    ```
+   Once you have the Helm chart tarball, you can install Synapse using Helm with the downloaded chart file.
+
+   ```bash
+   helm install synapse ./helm-charts-<version>.tgz
+   ```
+
+   You can customize the installation by passing additional configuration values using the --values (or -f) flag. For example:
+
+   ```bash
+   helm install synapse ./helm-charts-<version>.tgz --values custom-values.yaml
+   ```
+
+   Create a `custom-values.yaml` file if you need to override default values in the chart.
 
 3. **Verify the installation:**
 
-    ```bash
-    kubectl get pods -n synapse
-    ```
+   Check the status of the Synapse pods to ensure they are running correctly. This command lists the pods in the default namespace, or you can specify the namespace if Synapse was installed in a different one.
+
+   ```bash
+   kubectl get pods -n default
+   ```
+
+   Replace default with the appropriate namespace if Synapse was installed in a different namespace.
 
 This will deploy Synapse components within your Kubernetes cluster. You can customize the installation using Helm values.
+
+---
 
 ### Running with .NET Binaries
 
@@ -131,6 +151,8 @@ Running Synapse directly with .NET binaries allows you to run the services witho
     dotnet Synapse.Operator.dll
     ```
 
+---
+
 ### Using the `synctl` CLI
 
 The `synctl` CLI allows you to interact with the Synapse API from the command line.
@@ -154,6 +176,8 @@ The `synctl` CLI allows you to interact with the Synapse API from the command li
     ```
 
 You can now use `synctl` to create, manage, and run workflows.
+
+---
 
 ## Next Steps
 
