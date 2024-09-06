@@ -1,15 +1,22 @@
 Synapse is built on a resource-oriented architecture, inspired by Kubernetes, to optimize scalability, resilience, and maintainability. Each component is specialized to manage distinct system resources, ensuring efficient operation and seamless integration. This document provides an in-depth overview of Synapse's core components and offers best practices for their effective usage.
 
+## Overview
+
+![synapse-c4 drawio (2)](https://github.com/user-attachments/assets/e6ee3ee9-92b4-4ee9-b3fe-031b52800aef)
+
 ## API Server
 
-### Overview
+### Description
+
 The API Server is the central hub for managing Synapse resources and provides the HTTP API that facilitates communication with other components and users. It also optionally serves the Dashboard, which is Synapse's graphical user interface (GUI).
 
 ### Key Functions
+
 - **Resource Management:** Handles CRUD operations for Synapse resources such as workflows, correlators, and operators.
 - **Dashboard (Optional):** Offers a web-based interface for visual interaction with Synapse components.
 
 ### Best Practices for Usage
+
 - **Secure API Access:** Implement and manage authentication and authorization to protect access to the API.
 - **Monitor API Performance:** Use monitoring tools to track the performance and health of the API server, including response times and error rates.
 - **Optimize Dashboard Usage:** Regularly review and update the Dashboard to ensure it meets user needs and reflects current system states.
@@ -28,14 +35,17 @@ The API Server is the central hub for managing Synapse resources and provides th
 
 ## Operator
 
-### Overview
+### Description
+
 The Operator manages the execution and lifecycle of workflows and workflow instances within Synapse.
 
 ### Key Functions
+
 - **Workflow Management:** Controls the initiation and execution of workflows.
 - **Workflow Instance Control:** Oversees the lifecycle of workflow instances, including starting, stopping, and monitoring.
 
 ### Best Practices
+
 - **Ensure Workflow Resilience:** Monitor workflow execution and implement strategies to handle failures or retries effectively.
 - **Balance Load:** Optimize scheduling and resource allocation to prevent bottlenecks and maintain system performance.
 - **Regular Monitoring:** Continuously monitor the status and performance of workflows to ensure smooth operation.
@@ -55,14 +65,17 @@ The Operator manages the execution and lifecycle of workflows and workflow insta
 
 ## Correlator
 
-### Overview
+### Description
+
 The Correlator performs Complex Event Processing (CEP) by analyzing and correlating ingested events based on predefined rules.
 
 ### Key Functions
+
 - **Event Correlation:** Detects and processes events to identify patterns and relationships.
 - **Pattern Recognition:** Recognizes complex patterns within the event stream.
 
 ### Best Practices
+
 - **Define Effective Rules:** Regularly review and update correlation rules to ensure accurate event detection and processing.
 - **Monitor Event Streams:** Use monitoring tools to track the performance of event processing and identify any anomalies.
 - **Optimize Performance:** Fine-tune correlation rules and processing settings to handle high volumes of events efficiently.
@@ -79,14 +92,17 @@ The Correlator performs Complex Event Processing (CEP) by analyzing and correlat
 
 ## Runner
 
-### Overview
+### Description
+
 The Runner executes individual instances of workflows, handling the tasks and transitions defined in the workflow.
 
 ### Key Functions
+
 - **Task Execution:** Processes tasks according to workflow definitions.
 - **Instance Isolation:** Ensures that each workflow instance operates independently to maintain data integrity.
 
 ### Best Practices
+
 - **Monitor Task Processing:** Keep track of task execution metrics to identify and resolve potential issues.
 
 ### Configuration
@@ -97,7 +113,8 @@ See [operator configuration](#configuration-1) for more information.
 
 ## CLI
 
-### Overview
+### Description
+
 The Command Line Interface (CLI) allows users to interact with Synapse's API directly from the command line. It supports a range of operations including resource management and workflow control.
 
 ### Configuration
