@@ -85,6 +85,7 @@ The Operator manages the execution and lifecycle of workflows and workflow insta
 | SYNAPSE_RUNTIME_K8S_POD | `no` | The template to use to create runner containers.<br>*If not set, Synapse's default pod template is used.* |
 | SYNAPSE_RUNTIME_K8S_SECRETS_VOLUME_NAME | `no` | The name of the volume on which to mounts secrets.<br>*Defaults to `secrets`.* |
 | SYNAPSE_RUNTIME_K8S_SECRETS_MOUNT_PATH | `no` | The path to the directory to mount the secrets volume to.<br>*Defaults to `/run/secrets/synapse`.* |
+| SYNAPSE_RUNTIME_K8S_SERVICE_ACCOUNT | `no` | The name of the service account that grants the runner the ability to spawn containers when its container platform has been set to `kubernetes`.<br>*Required if the runner's platform has been set to `kubernetes`. |
 
 ##### Native Runtime Configuration
 
