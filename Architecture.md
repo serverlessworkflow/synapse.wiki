@@ -62,6 +62,7 @@ The Operator manages the execution and lifecycle of workflows and workflow insta
 | SYNAPSE_RUNNER_API | `yes` | The absolute URI that references the Synapse API used by runners spawned by the operator. |
 | SYNAPSE_RUNNER_LIFECYCLE_EVENTS | `no` | Configures whether or not runners spawned by the operator should publish lifecycle events.<br>*Supported values are: `true` and `false`.*<br>*Defaults to `true`.* |
 | SYNAPSE_RUNNER_CONTAINER_PLATFORM | `no` | Configures the platform used by runners spawned by the operator to create and manage containers.<br>*Supported values are: `docker` and `kubernetes`.*<br>*Defaults to `docker`.* |
+| SYNAPSE_RUNTIME_MODE | `no` | Configures the runtime to use.<br>*Supported values are: `docker`, `kubernetes` and `native`.*<br>*Defaults to `docker`.* |
 
 ##### Docker Runtime Configuration
 
@@ -84,6 +85,13 @@ The Operator manages the execution and lifecycle of workflows and workflow insta
 | SYNAPSE_RUNTIME_K8S_POD | `no` | The template to use to create runner containers.<br>*If not set, Synapse's default pod template is used.* |
 | SYNAPSE_RUNTIME_K8S_SECRETS_VOLUME_NAME | `no` | The name of the volume on which to mounts secrets.<br>*Defaults to `secrets`.* |
 | SYNAPSE_RUNTIME_K8S_SECRETS_MOUNT_PATH | `no` | The path to the directory to mount the secrets volume to.<br>*Defaults to `/run/secrets/synapse`.* |
+
+##### Native Runtime Configuration
+
+| Name | Required | Description |
+|:-----|:--------:|:------------|
+| SYNAPSE_RUNTIME_NATIVE_DIRECTORY | `yes` | The path to the directory that contains the runner binaries. |
+| SYNAPSE_RUNTIME_NATIVE_EXECUTABLE | `yes` | The path to the runner executable file. |
 
 ## Correlator
 
