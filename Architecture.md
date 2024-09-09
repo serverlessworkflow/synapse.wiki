@@ -63,6 +63,28 @@ The Operator manages the execution and lifecycle of workflows and workflow insta
 | SYNAPSE_RUNNER_LIFECYCLE_EVENTS | `no` | Configures whether or not runners spawned by the operator should publish lifecycle events.<br>*Supported values are: `true` and `false`.*<br>*Defaults to `true`.* |
 | SYNAPSE_RUNNER_CONTAINER_PLATFORM | `no` | Configures the platform used by runners spawned by the operator to create and manage containers.<br>*Supported values are: `docker` and `kubernetes`.*<br>*Defaults to `docker`.* |
 
+##### Docker Runtime Configuration
+
+| Name | Required | Description |
+|:-----|:--------:|:------------|
+| SYNAPSE_RUNTIME_DOCKER_API_ENDPOINT | `no` | The endpoint of the Docker API to use to spawn runners.<br>*Defaults to `npipe://./pipe/docker_engine` in Windows, and to `unix:/var/run/docker.sock` in Unix systems. |
+| SYNAPSE_RUNTIME_DOCKER_API_VERSION | `no` | The version of the Docker API to use to spawn runners. |
+| SYNAPSE_RUNTIME_DOCKER_CONTAINER | `no` | The path to the YAML file used to configure the template of runner containers.<br>*If not set, Synapse's default container template is used.* |
+| SYNAPSE_RUNTIME_DOCKER_IMAGE_REGISTRY | `no` | The name of the image registry to use when pulling the runner image. |
+| SYNAPSE_RUNTIME_DOCKER_IMAGE_PULL_POLICY | `no` | The Docker image pull policy to use.<br>*Supported values are: `Always`, `IfNotPresent` and `Never`.*<br>*Defaults to `Always`.* |
+| SYNAPSE_RUNTIME_DOCKER_NETWORK | `no` | The name of the network, if any, to connect Runner containers to.<br>*Defaults to `synapse`.* |
+| SYNAPSE_RUNTIME_DOCKER_SECRETS_DIRECTORY | `no` | The path to the directory that contains the secrets to mount onto runner containers.<br>*Defaults to `%USERPROFILE%/.synapse/secrets`.* |
+| SYNAPSE_RUNTIME_DOCKER_SECRETS_MOUNT_PATH | `no` | The path to the directory to mount the secrets volume to.<br>*Defaults to `/run/secrets/synapse`.* |
+
+##### Kubernetes Runtime Configuration
+
+| Name | Required | Description |
+|:-----|:--------:|:------------|
+| SYNAPSE_RUNTIME_K8S_KUBECONFIG | `no` | The path to the Kubeconfig file to use, if any.<br>*Defaults to `InCluster` configuration.* |
+| SYNAPSE_RUNTIME_K8S_POD | `no` | The template to use to create runner containers.<br>*If not set, Synapse's default pod template is used.* |
+| SYNAPSE_RUNTIME_K8S_SECRETS_VOLUME_NAME | `no` | The name of the volume on which to mounts secrets.<br>*Defaults to `secrets`.* |
+| SYNAPSE_RUNTIME_K8S_SECRETS_MOUNT_PATH | `no` | The path to the directory to mount the secrets volume to.<br>*Defaults to `/run/secrets/synapse`.* |
+
 ## Correlator
 
 ### Description
