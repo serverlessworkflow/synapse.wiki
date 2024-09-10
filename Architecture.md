@@ -94,6 +94,7 @@ The Operator manages the execution and lifecycle of workflows and workflow insta
 |:-----|:--------:|:------------|
 | SYNAPSE_RUNTIME_NATIVE_DIRECTORY | `yes` | The path to the directory that contains the runner binaries. |
 | SYNAPSE_RUNTIME_NATIVE_EXECUTABLE | `yes` | The path to the runner executable file. |
+| SYNAPSE_RUNTIME_NATIVE_SECRETS_DIRECTORY | `no` | The path to the directory that contains the secrets to mount onto runner containers.<br>*Defaults to `%USERPROFILE%/.synapse/secrets`.* |
 
 ## Correlator
 
