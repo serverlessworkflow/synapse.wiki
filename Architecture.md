@@ -32,6 +32,10 @@ The API Server is the central hub for managing Synapse resources and provides th
 | SYNAPSE_API_JWT_AUTHORITY | `yes` | The API's JWT authority.<br>Must be the URI used by other Synapse applications to connect to the API. |
 | SYNAPSE_API_CLOUD_EVENTS_ENDPOINT | `no` | An absolute URI that references the endpoint the API publishes cloud events to.<br>If not set, the API won't publish any event. |
 | SYNAPSE_DASHBOARD_SERVE | `no` | Configures whether or not the API should serve the Dashboard.<br>*Supported values are: `true` and `false`.*<br>*Defaults to `false`.* |
+| SYNAPSE_DATABASE_SEEDING_RESET | `no` | A boolean indicating whether or not to reset the database upon starting the API server.<br>*Defaults to `false`.* |
+| SYNAPSE_DATABASE_SEEDING_DIRECTORY | `no` | The directory from which to load the static resources used to seed the database.<br>*Defaults to `SYNAPSE_DIRECTORY/data/seed`.* |
+| SYNAPSE_DATABASE_SEEDING_OVERWRITE | `no` | A boolean indicating whether or not to overwrite existing resources.<br>*Defaults to `false`.* |
+| SYNAPSE_DATABASE_SEEDING_FILE_PATTERN | `no` | GLOB pattern used to match the static resource files to use to seed the database.<br>*Defaults to `*.*`.* |
 
 ## Operator
 
